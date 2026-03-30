@@ -1,0 +1,31 @@
+# Privacy Policy — Where Is This TV-Quote From?
+
+**Last updated: March 2026**
+
+## Overview
+Where Is This TV-Quote From? is developed by Carbon Snitch. This policy explains what data is collected and how it is used.
+
+## Data We Collect
+**We do not collect any personal data.**
+
+All game progress (coins, streak, answered quotes, unlocked categories) is stored locally on your device using Android SharedPreferences. This data never leaves your device and is not transmitted to any server.
+
+## Advertising
+This app uses Google AdMob to display advertisements. AdMob may collect device identifiers and usage data to serve personalised ads in accordance with Google's privacy policy. You can review Google's privacy policy at: https://policies.google.com/privacy
+
+To opt out of personalised advertising, visit your device's Google Settings > Ads > Opt out of Ads Personalisation.
+
+## Third-Party Services
+- **Google AdMob** — advertising platform (see Google's privacy policy)
+- **Google Play Services** — required for Android functionality
+
+## Children
+This app is rated Everyone and does not knowingly collect data from children under 13.
+
+## Changes
+We may update this policy. Continued use of the app after changes constitutes acceptance of the updated policy.
+
+## Contact
+For questions about this privacy policy, contact: [mustefarm@proton.me]
+
+Carbon Snitch
